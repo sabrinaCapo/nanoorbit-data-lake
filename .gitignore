@@ -1,0 +1,8 @@
+/*
+!/notebooks/
+!/docs/
+!/.gitignore
+/notebooks/*
+!/notebooks/Projet/
+.ipynb_checkpoints/
+spark-warehouse/

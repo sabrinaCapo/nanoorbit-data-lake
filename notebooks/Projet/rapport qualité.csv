@@ -1,0 +1,9 @@
+curated : télémétrie 1019520 | événements 2264 | passages 3456
+
+source       | anomalie                         |   nombre | règle appliquée
+télémétrie   | lignes en double                 |     4992 | dédoublonnage sur (sat_id, ts_utc)
+télémétrie   | valeurs manquantes               |    61252 | Les valeurs manquantes restent null (avg/min/max les ignorent)
+télémétrie   | températures en kelvins          |   138240 | conversion °C = K - 273,15 pour 8 satellites (NO-41 à NO-48)
+télémétrie   | lignes livrées le lendemain      |    20388 | rattachées à la date de la mesure (ts_utc, UTC)
+événements   | identifiants non normalisés      |      327 | numéro extrait puis reformaté en NO-nn
+événements   | satellite absent du référentiel  |       24 | écartés dans rejets/events_orphelins
